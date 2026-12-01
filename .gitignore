@@ -16,3 +16,27 @@ venv/
 
 # Temporary files
 *.log
+
+# Local build cache
+/build/.caches/
+
+# Local secrets and configuration
+.env
+.env.*
+!.env.example
+secrets/
+credentials/
+
+# Test reports and coverage
+allure-results/
+allure-report/
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+test-results/
+
+# Local learning helpers
+/lesson_04/test_browser.py
+/lesson_06/capture_gitflic_cookies.py
+/lesson_06/dynamic_loading.png
